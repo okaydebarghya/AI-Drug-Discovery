@@ -1,7 +1,24 @@
 {
-    "MAE": 0.5070786446481248,
-    "RMSE": 0.7469091988669462,
-    "R2": 0.8819766143033171,
-    "training_samples": 902,
-    "testing_samples": 226
+    "model_name": "Optimized Extra Trees",
+    "split_method": "Bemis-Murcko scaffold split",
+    "test_metrics": {
+        "MAE": 0.3913149668874175,
+        "RMSE": 0.5664780715619829,
+        "R2": 0.9021732396926462
+    },
+    "baseline_metrics": {
+        "MAE": 1.4821026320605721,
+        "RMSE": 1.8143390686255572,
+        "R2": -0.0035254026153312967
+    },
+    "cross_validation_mae": 0.5852757195406642,
+    "training_samples": 977,
+    "testing_samples": 151,
+    "unique_scaffolds": 584,
+    "best_parameters": {
+        "regressor__n_estimators": 250,
+        "regressor__min_samples_leaf": 1,
+        "regressor__max_features": 1.0,
+        "regressor__max_depth": "None"
+    }
 }
