@@ -113,3 +113,10 @@ def get_molecular_scaffold(smiles):
         return "ACYCLIC_" + Chem.MolToSmiles(molecule)
 
     return scaffold
+
+def get_descriptor_names():
+    """
+    Return names of RDKit molecular descriptors.
+    Excludes Morgan fingerprint bits.
+    """
+    return DESCRIPTOR_NAMES
